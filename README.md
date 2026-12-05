@@ -34,15 +34,15 @@ Made for the Silicon Valley School of Design competition.
 
 What you are carrying.
 
-![What you are carrying, beside the work on the Mac](docs/screens/mac-carrying.png)
+![What you are carrying, beside the work on the Mac](docs/mac-carrying.png)
 
 How far away you need to get.
 
-![Choosing how far away to step, on the Mac](docs/screens/mac-distance.png)
+![Choosing how far away to step, on the Mac](docs/mac-distance.png)
 
 The thought resting. The desktop still there.
 
-![A thought resting beside the work](docs/screens/mac-resting.png)
+![A thought resting beside the work](docs/mac-resting.png)
 
 Nothing is resting.
 
