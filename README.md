@@ -1,61 +1,179 @@
 
+<div align="center">
+
+# Fallow
+
+**A creative pause companion.**
+
+macOS · iOS
+
+*Honorable Mention — Silicon Valley School of Design Competition 2026*
+
+<img src="docs/hero.jpg" alt="Fallow — three orbs resting in an open sky" width="100%">
+
+<br>
+
+### What if technology protected the empty space that creatives need?
+
+Designers and other creatives have many tools for making ideas.<br>
+Almost none protect the empty space the work needs.
+
+Fallow is not another place to produce.<br>
+It is a place to set a thought down.
+
+</div>
+
+<br>
+
+## Meet Fallow
 
 https://github.com/user-attachments/assets/2698699d-7a4b-485f-97c0-828f27ac7d23
 
-# Fallow
-**A creative pause companion.**
-![Three orbs resting in an open sky](docs/hero.jpg)
+<br>
 
-## The problem
+## The experience
 
-Designers and other creatives have many tools for making ideas. Almost none protect the empty space the work needs.
+### Beside your work.
 
-## What it is
+*Fallow for macOS.*
 
-Fallow is not another place to produce. It is a place to set a thought down.
+Fallow stays beside the work. Say what you are carrying, or type it. Choose how far away you need to get. Press and hold the orb until the thought rests.
 
-## On the Mac
+The desktop stays yours.
 
-Fallow stays beside the work. Say what you are carrying, or type it. Choose how far away you need to get. Press and hold the orb until the thought rests. The desktop stays yours.
+<p align="center">
+  <img src="docs/mac-carrying.png" alt="Capturing a creative thought on macOS" width="50%">
+</p>
 
-## On the iPhone
+<p align="center">
+  <img src="docs/mac-resting.png" alt="A thought resting beside the work on macOS" width="100%">
+</p>
 
-The same pause, when you are away from the desk. Capture what you are carrying, or sit with a thought that is already resting. It stays in step with the Mac.
+<br>
 
-## Coming back
+### Away from your desk.
 
-When a return was chosen, Fallow sends one gentle nudge. A breath, an open-ended rest, or a night you are running on empty stays quiet. You can let it be for now.
+*Fallow for iPhone.*
 
-## Where it is
+The same quiet space, wherever you are. Capture what you are carrying, let a thought rest, or return to it when you are ready.
 
-Fallow is in use on my own machines. Coming soon on the App Store for Mac and iPhone.
+<p align="center">
+  <img src="docs/ios-home.png" alt="Fallow iOS home screen" width="34%">
+  &nbsp;&nbsp;&nbsp;
+  <img src="docs/ios-resting.png" alt="A resting thought on iOS" width="34%">
+</p>
 
-<img src="docs/app-store-badge.png" alt="Download on the App Store" width="120" height="40">
+<br>
 
-Made for the Silicon Valley School of Design competition.
+### Coming back, when you're ready.
 
-## Screens
+When a return was chosen, Fallow sends one gentle nudge. A breath, an open-ended rest, or a night you are running on empty stays quiet.
 
-What you are carrying.
+You can let it be for now.
 
-![What you are carrying, beside the work on the Mac](docs/mac-carrying.png)
+<br>
 
-How far away you need to get.
+## Designed with intention
 
-![Choosing how far away to step, on the Mac](docs/mac-distance.png)
+Fallow explores a different relationship between technology and creative work. Rather than helping people produce more, it creates space to disengage, recover perspective, and return on their own terms.
 
-The thought resting. The desktop still there.
+| Design principle | Expression |
+| :--- | :--- |
+| **Intentional friction** | Press-and-hold interactions create a deliberate moment of release. |
+| **Ambient presence** | A quiet desktop companion that exists beside the work rather than interrupting it. |
+| **Sensory continuity** | Organic motion, atmospheric landscapes, sound, and haptic feedback make the pause feel tangible. |
+| **Permission to disconnect** | Open-ended rest without productivity scores, streaks, or pressure to return. |
+| **Gentle reentry** | Thoughtful transitions and optional reminders instead of demanding notifications. |
 
-![A thought resting beside the work](docs/mac-resting.png)
+<br>
 
-Nothing is resting.
+## Under the hood
 
-![The iPhone, with nothing resting yet](docs/screens/phone-empty.png)
+Fallow is designed and developed natively for Apple's platforms, with a shared application core and distinct experiences for macOS and iOS.
 
-The thought, set down.
+### Technologies
 
-![The thought set down on the iPhone](docs/screens/phone-resting.png)
+| Technology | Purpose |
+| :--- | :--- |
+| Swift | Core application logic and shared services |
+| SwiftUI | Declarative interfaces and custom animations |
+| AppKit | Native floating macOS companion panels |
+| Swift Observation | Reactive application and session state |
+| Speech & AVFoundation | Voice capture, transcription, and audio |
+| UserNotifications | Gentle, session-aware return reminders |
+| OpenAI API | Structured thought distillation and creative-state interpretation |
+| UserDefaults | Local session persistence |
 
-Welcome back, when you are ready.
+### Architecture
 
-![Returning to the thought](docs/screens/return.png)
+    Fallow
+    ├── Shared
+    │   ├── Session lifecycle and state
+    │   ├── Thought interpretation
+    │   ├── Voice capture
+    │   ├── Return policies and notifications
+    │   └── Persistence and synchronization interface
+    │
+    ├── macOS
+    │   ├── Floating companion panel
+    │   ├── Orb interactions and motion
+    │   └── Desktop softening and return experience
+    │
+    ├── iOS
+    │   ├── Home and pause experiences
+    │   ├── Atmospheric environments
+    │   └── Rest, reflection, and reentry
+    │
+    └── Tests
+        └── Session lifecycle tests
+
+### AI with boundaries
+
+Fallow uses AI to help distill an unresolved thought and identify patterns of creative stuckness.
+
+The interpreter is constrained by a structured response schema and recognizes four creative states:
+
+- Looping
+- Too much input
+- Lost perspective
+- Running on empty
+
+It is intentionally not a creative assistant. It does not solve the creative problem, generate ideas, or prescribe what someone should do next.
+
+The decision to pause remains with the person.
+
+### Development status
+
+Fallow currently supports native experiences on both macOS and iOS, with local session persistence and staged cross-device continuity for demonstration.
+
+The shared synchronization interface is designed to support a future production synchronization service.
+
+<br>
+
+## Recognition
+
+**Honorable Mention — Silicon Valley School of Design, 2026**
+
+Fallow was independently conceptualized, designed, and developed for the Silicon Valley School of Design competition.
+
+From product strategy and interaction design to native application engineering, Fallow explores how technology can support the creative process without asking more of it.
+
+<br>
+
+---
+
+<div align="center">
+
+### A little space changes things.
+
+Coming soon to macOS and iOS.
+
+<img src="docs/app-store-badge.png" alt="Coming soon to the App Store" width="120">
+
+<br><br>
+
+Designed and developed by [Allyson Keightley](https://github.com/akeight).
+
+*Made for the space between ideas.*
+
+</div>
